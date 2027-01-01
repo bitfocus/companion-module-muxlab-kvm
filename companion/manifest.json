@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "muxlab-kvm",
+	"name": "muxlab-kvm",
+	"shortname": "MuxLab",
+	"description": "Controls MuxLab AV over IP devices through a MuxLab Network Controller",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-muxlab-kvm.git",
+	"bugs": "https://github.com/bitfocus/companion-module-muxlab-kvm/issues",
+	"maintainers": [
+		{
+			"name": "Joseph Adams",
+			"email": "josephdadams@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "MuxLab",
+	"products": ["Network Controller", "500810", "500811", "500812"],
+	"keywords": ["KVM", "AV over IP", "HDMI over IP", "Matrix"]
+}
